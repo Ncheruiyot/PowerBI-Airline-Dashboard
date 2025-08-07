@@ -80,5 +80,3 @@ To explore the dashboard:
 
 ---
 
-## 📌 Repository Structure
-
